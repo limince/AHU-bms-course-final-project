@@ -1,0 +1,63 @@
+{
+  "dt_s": 1.0,
+  "vehicle": {
+    "rolling_resistance_coeff": 0.015,
+    "vehicle_mass_kg": 1500.0,
+    "gravity_mps2": 9.8,
+    "road_grade_rad": 0.0,
+    "frontal_area_m2": 3.0,
+    "air_density_kg_per_m3": 1.202,
+    "drag_coefficient": 0.3,
+    "rotational_mass_factor": 1.04,
+    "driveline_efficiency": 0.95,
+    "auxiliary_power_kw": 0.0
+  },
+  "fuel_cell": {
+    "min_power_kw": 0.0,
+    "max_power_kw": 51.0,
+    "ramp_rate_kw_per_s": 5.0,
+    "dc_dc_efficiency": 0.98,
+    "hydrogen_map_file": "fuel_cell_map.csv"
+  },
+  "fuel_cell_initial_power_kw": 0.0,
+  "battery": {
+    "cell_capacity_ah": 10.2,
+    "series_cells": 103,
+    "parallel_strings": 2,
+    "cell_nominal_voltage_v": 3.2,
+    "max_discharge_c_rate": 10.0,
+    "max_charge_c_rate": 5.0,
+    "initial_soc": 0.6,
+    "target_soc": 0.6,
+    "ocv_coefficients": [
+      3.421,
+      0.08786,
+      -0.1737,
+      2.1e-05,
+      0.08428,
+      -0.00622
+    ],
+    "pack_capacity_ah": 20.4,
+    "pack_nominal_voltage_v": 329.6,
+    "nominal_continuous_discharge_limit_kw": 67.2384,
+    "nominal_continuous_charge_limit_kw": 33.6192,
+    "rc_lookup_file": "battery_rc_lookup.csv",
+    "initial_cell_polarization_voltage_v": 0.0,
+    "soc_min": 0.2,
+    "soc_max": 0.8,
+    "max_discharge_current_a": 204.0,
+    "max_charge_current_a": 102.0,
+    "coulombic_efficiency": 1.0
+  },
+  "version": "2026-12-02",
+  "evaluation": {
+    "terminal_soc_error_pass_threshold": null,
+    "terminal_soc_reference": 0.6
+  },
+  "mpc": {
+    "weights": "student_designed",
+    "prediction_horizon": "student_designed",
+    "control_horizon": "student_designed",
+    "demand_prediction": "hold_current_power"
+  }
+}
